@@ -82,7 +82,7 @@
     "linkedom": "^0.18.13",
     "micromark": "4.0.3",
     "micromark-extension-gfm": "3.0.0",
-    "parse5": "8.0.1",
+    "parse5": "8.1.1",
     "parse5-htmlparser2-tree-adapter": "8.0.1",
     "pg": "8.23.1"
   },
